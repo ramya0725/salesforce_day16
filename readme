@@ -1,0 +1,88 @@
+1. Duplicate Notifications
+Possible Causes:
+Multiple flows triggering the same action
+Duplicate Apex triggers
+Incorrect automation logic
+Debugging Approach:
+Check debug logs
+Review Flow execution details
+Verify trigger logic
+Use Apex Replay Debugger to trace execution
+2. Attendance Calculations Wrong
+Possible Causes:
+Incorrect formulas
+Missing records
+Data type issues
+Debugging Approach:
+Verify input data
+Check formula calculations
+Review Apex code and logs
+Test with sample records
+3. Flow Not Triggering
+Possible Causes:
+Entry criteria not met
+Flow inactive
+Record updates not occurring
+Debugging Approach:
+Verify flow activation
+Check entry conditions
+Use Flow Debug mode
+Review debug logs
+4. Approval Process Stuck
+Possible Causes:
+Missing approver
+Incorrect approval criteria
+Automation conflicts
+Debugging Approach:
+Check approval history
+Verify approver assignment
+Review automation dependencies
+Analyze debug logs
+Performance Discussion
+If 50,000 users access the system simultaneously, the following problems may occur:
+UI
+Slow page loading
+Delayed component rendering
+Browser performance issues
+Backend
+Increased server load
+API response delays
+Governor limit issues
+Database
+Slow queries
+Record locking
+High transaction volume
+Notifications
+Delivery delays
+Queue congestion
+Automation
+Flow execution delays
+Trigger performance issues
+Increased processing time
+LWC Best Practices
+Create reusable components
+Minimize unnecessary server calls
+Use efficient data loading
+Follow clean architecture principles
+Keep components modular
+Avoid duplicate logic
+Use proper error handling
+Optimize rendering performance
+Maintainability
+Developers should write:
+Modular Code
+Easier to understand
+Easier to test
+Easier to update
+Reusable Components
+Reduce duplication
+Improve consistency
+Save development time
+Debuggable Systems
+Faster issue resolution
+Better reliability
+Easier troubleshooting
+Avoid quick hacks because they create technical debt and make future maintenance difficult.
+......Reflection
+Why is debugging one of the most important skills in software engineering?
+Debugging helps developers identify, analyze, and fix issues efficiently. Enterprise applications are complex, and problems can affect thousands of users. Strong debugging skills improve system reliability, reduce downtime, and help maintain high-quality software. Debugging also develops problem-solving abilities, making developers more effective in building and maintaining scalable systems.
